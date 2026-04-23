@@ -49,6 +49,10 @@ The Money Library proposes an interest rate model starting with AAVE’s deposit
 
 The Money Library could adopt a similar dynamic adjustment mechanism to respond to market conditions, ensuring sustainability and fairness. For instance, if the utilization rate of the lending pool exceeds a certain threshold, interest rates could rise quickly to attract more liquidity or discourage further borrowing. Conversely, lower utilization rates could trigger decreased interest rates to attract borrowers.
 
+### Excess Reserves and Social Impact Loans
+
+Excess reserves within the Money Library—derived from the bank's share of interest, unclaimed funds from inactive wallets, or other surpluses—will be made available to provide low-interest loans. Priority for these loans will be given to projects under the Breadchain Cooperative and other socially advantageous initiatives that align with the system's values of equity and community empowerment. This mechanism ensures that the system's growth directly contributes to the broader social economy.
+
 ---
 
 ## Example Scenario: Bob, Charlotte, and Joy
